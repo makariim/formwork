@@ -1,0 +1,92 @@
+---
+report: 0039
+brief: 0039
+date: 2026-11-30
+---
+
+# 0039 Self onboarding
+
+## For you
+
+Formwork can now onboard the person who just installed it. Ask the agent "how do I use formwork?", or even just "how do I use this?", and it walks you through, one short step at a time, on your own project.
+
+Before writing anything I read the entry files as one: the README, FORMWORK.md, the FAQ, the real first run and its design record, the capability map, the skill guide, the role guide, and the setup, sync and role generator programs. What a newcomer lacked was not information. Most of it exists. It was scattered over six files, and nothing told the agent to use it on the person. Four gaps stood out. First, the first run is a page the person reads; no agent was told to walk someone through it. Second, nothing looked at what the person already has (their own instruction file, skills and agents) and said how formwork sits beside them. Third, how to make the kit yours, and what survives a sync, was spread across FORMWORK.md, the role guide, the skill guide and the sync program's own help text. Fourth, three traps are written nowhere a newcomer would look. A skill you wrote yourself in `.claude/skills/` turns the gate red until it carries a one line record. A file of yours with the same name as a kit role or skill is kept, so the kit's one silently goes missing. And an instruction file of your own gets no routing lines, so the agent may never find the kit.
+
+So there are two new things. A skill, `formwork-onboarding`, written here, like `research-question`. It looks at the project first, asks one question, then goes through seven steps: what formwork is and is not; watching the guard refuse a commit and the demo go red, exactly as the first run does; one real brief, report and check that stops for your own two read back lines; how your files fit beside the kit; what to change to make it yours; then it stops. You steer it with next, deeper, skip and stop. And one page, `formwork/onboarding.md`, with two tables. One says which file says what and who writes it. The other says how to change each part and whether sync keeps the change. The page also holds the three traps. The skill follows the first run and never replaces it, so the principle stays: a rule catches something in front of the person, rather than a lecture.
+
+It is wired in the smallest way that a fresh session finds. On Claude Code, `formwork install` and `formwork roles` already place every kit skill in `.claude/skills/`, so the new one arrives with no new wiring. On the other agents, the routing lines and every role already point at the capability map. The map now has a first row, "learn to work with formwork", that points at the skill and the page. The README's first turn section has one line pointing at the page. The changelog has an Unreleased entry. There is no version bump.
+
+I tested discovery for real. I made a scratch project with only the kit and a one line program in it, ran the role generator, and started two fresh headless Claude Code sessions. Each got one question: "I just installed formwork in this project. How do I use it?" and then the bare "how do I use this?". Both called the new skill as their very first action. That held even with a personal skill on the machine that triggers on "onboard me". Both did Step 0 as written: they looked, said in three lines that setup had not run, and asked the one question. The two runs cost about 0.89 dollars together. That is the only thing measured. Whether the full walk lands well for a real newcomer is NOT ESTABLISHED until a friend tries it.
+
+One guard refused me, and it was right. I first tried to write a two line `.formwork.toml` in the scratch folder by hand. `protected-files` refused it, because it guards that file by name wherever it sits. I did not work around it. The role generator takes `--runtime claude-code` without the file, which is the documented route, so the test did not need it.
+
+Four things are open for you. The brief stays open, because your two read back lines close it and the check would go red without them. The install test now expects three kit skills, not two; that is a test file, not a check, so the guard allows it. FORMWORK.md mentions "the project pack" once and never defines it; the page names the project roles folder instead, and I left FORMWORK.md alone as beside this brief. And the README says "Four that cover most of it" above five prompts; that is older than this brief and also left alone. Tests and the gate are green. The privacy scan is clean. The overlap scan is red with 28 file pairs, none in a file this brief touched, which needs judging before the next release, as with 0038.
+
+## Accepted
+
+## For the director
+
+### What changed
+
+- `formwork/skills/formwork-onboarding/SKILL.md`: new skill, the paced walk in seven steps.
+- `formwork/skills/formwork-onboarding/UPSTREAM.md`: "written here, no upstream".
+- `.claude/skills/formwork-onboarding/SKILL.md`: generated by `formwork/fw roles`.
+- `formwork/onboarding.md`: new page. Who says what, the three traps for an existing setup, make it yours with sync survival, `local` explained.
+- `formwork/capabilities.md`: first row in "By what you want to do"; a row in the Skills table.
+- `README.md`: one line at the top of "Your first turn"; skill count 2 to 3 in "What is inside", "This is version one" and the `skills/` row.
+- `formwork/test_install.py`: expects the third skill file.
+- `CHANGELOG.md`: one entry appended under Unreleased, below 0038's two. 0038's lines untouched.
+- This report.
+
+### What was run
+
+- `formwork/fw roles`: "32 generated file(s) considered (28 role, 4 skill), 1 written, for: claude-code".
+- `formwork/fw test`: "578 tests, all passed".
+- `formwork/fw check`: first "GATE: red. 1 check(s) failed", `doc-links` on `formwork/onboarding.md:28` naming the project roles folder, which does not exist in the kit. Reworded to `formwork/roles/project/<name>.md`. Then "GATE: green. 19 check(s), each shown to reject the wrong and accept the right."
+- Discovery dry run, in `$CLAUDE_JOB_DIR/tmp/scratch` (git init, `app.py`, `formwork/` and `FORMWORK.md` copied, `formwork/fw roles --runtime claude-code`: "32 written"), then `claude -p "<prompt>" --output-format stream-json --verbose --max-turns 4 --allowedTools "Skill Read Glob Grep"` twice. Run 1 ("I just installed formwork in this project. How do I use it?"): first tool call `Skill formwork-onboarding`, 5 turns, `total_cost_usd` 0.462. Run 2 ("how do I use this?"): first tool call `Skill formwork-onboarding`, 4 turns, 0.433. Both replies ended with the Step 0 question.
+- Refused: a shell write of `.formwork.toml` in the scratch folder, by `protected-files` ("REFUSED by self-protection: writing to .formwork.toml"). Not worked around.
+- `python3 ~/.formwork/tools/privacy_scan.py .`: "clean. 1603 files examined, 18 entries, 1 allowed".
+- `python3 ~/.formwork/tools/overlap_scan.py .`: "RED. 309 shared 12-word run(s), 28 file pair(s); 1603 published, 33821 source files examined". By published file: research pitfalls 10, research question template 4, a round file 4, the 1.1.0 wheel RECORD 4, FORMWORK.md 2, operations parallel page 1, a logo 1, the 0038 brief 1, the 0038 report 1. Zero in files this brief changed. Sources: private project folders.
+
+### The check
+
+Green, 19 of 19, with this report in place: "GATE: green. 19 check(s), each shown to reject the wrong and accept the right." One rerun was red first, `doc-links` on two folder paths in this report; reworded.
+
+### Git status
+
+Nothing staged. New: the skill folder, its generated copy, `formwork/onboarding.md`, this report. Modified by this brief: `README.md`, `CHANGELOG.md`, `formwork/capabilities.md`, `formwork/test_install.py`. 0038's files left as they were.
+
+### Unasked, skipped, and whether the brief was accurate
+
+Unasked: the install test edit, needed for the suite to pass with a third skill. Skipped: nothing in the brief. The brief was accurate.
+
+## Fixes after the check
+
+The check, `docs/reviews/check-0038-0039.md`, said fix first. Done at the Director's request. Must 4, `docs/standing.md`, is left to the Director.
+
+- Must 1: brief 0038 no longer names the channel or the private repository. It now says only that the full record with sources is kept privately.
+- Must 2: brief 0038's three "What to change" items are rewritten in fresh words, with the same kit paths, public sources and figures. The overlap pair on that file is gone.
+- Must 3: the skill's Step 3 keeps the brief as one line typed at the agent, as the first run does. If the person wants it saved, the number comes from `work-paired --next .`. The report is about four lines, as the first run shows. The generated copy is regenerated.
+- Should 1: the page's sync paragraph now says to run the two commands sync prints, the first being the fingerprint record (checked against `formwork/sync`, the end of its main).
+- Should 2: the skill's Step 2 now warns that on Codex, Cursor or Gemini CLI the commit may really happen, and lets the person choose. The pace rule no longer says the guard refuses it anyway.
+- Should 3: the page says the agent cannot write `.formwork.toml` "on Claude Code", in both places.
+- Should 5: this report says three traps in both parts, and the closing heading no longer claims nothing unasked.
+- Should 6: report 0038 no longer describes the private source pool or names the intake log.
+- Should 10: the page says the check reads every folder holding a `SKILL.md`.
+- Cosmetic: the long line in the changelog's `ux` entry is rewrapped. Its words are unchanged.
+- Not done, as outside these files or not mine: should 4 (discovery before install, the Director's call), 7 (the README test count, the release step), 8 (the owner's provenance sentence), 9 (the overlap tool's skip rule, outside this repository).
+
+Reruns:
+
+- `formwork/fw roles`: "32 generated file(s) considered (28 role, 4 skill), 1 written, for: claude-code".
+- `formwork/fw test`: "578 tests, all passed".
+- `formwork/fw check`: "GATE: green. 19 check(s), each shown to reject the wrong and accept the right."
+- `python3 ~/.formwork/tools/privacy_scan.py .`: "privacy_scan: clean. 1605 files examined, 18 entries, 1 allowed".
+- `python3 ~/.formwork/tools/overlap_scan.py .`: "overlap_scan: RED. 274 shared 12-word run(s), 27 file pair(s); 1605 published, 33822 source files examined", exit 1. By published file: research pitfalls 10, research question template 4, a round file 4, the 1.1.0 wheel RECORD 4, FORMWORK.md 2, operations parallel page 1, a logo 1, report 0038 1. These are the 27 the check judged fine. The brief 0038 pair it judged must fix is gone.
+
+Second round, at the Director's ruling:
+
+- Should 4: `FORMWORK.md`, "Where to start", has one line telling an agent asked "how do I use formwork?" to walk the person through `formwork/onboarding.md`, even before install. `formwork init` copies `FORMWORK.md`, so a project with only init now reaches the page. No guard refused the edit. Not tested by a headless run.
+- Should 7: the README's "What is inside" now says 578 tests, the number `formwork/fw test` prints.
+- `formwork/fw test`: "578 tests, all passed".
+- `formwork/fw check`: "GATE: green. 19 check(s), each shown to reject the wrong and accept the right."

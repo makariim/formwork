@@ -1,6 +1,6 @@
 ---
-updated: 2026-11-22
-by: the director (brief 0035 accepted)
+updated: 2026-12-01
+by: the director
 ---
 
 # Standing brief
@@ -16,6 +16,8 @@ and a gate of checks that shows itself failing as well as passing. It carries
 nothing about anybody's product. It is the shape, empty.
 
 ## Where we are now
+
+**2026-12-01, the director:** briefs 0038 (several licences per skill; the moved controls line in the ux pack) and 0039 (an onboarding skill and page for a new user) are built and not committed. A separate check asked for fixes; they are made and wait for a recheck. Open before release: the overlap scan is red on file pairs the check judged as shared generic or kit text, which need allow entries or a skip rule before the scan says clean; one sentence for the `skill-provenance` CANNOT TELL line was refused by `protected-files` and waits for the owner. Both briefs stay open for the owner's read back. Reports: `docs/reports/0038-intake-skill-licences-and-moved-controls.md`, `docs/reports/0039-self-onboarding.md`; check: `docs/reviews/check-0038-0039.md`.
 
 **2026-11-22, the director's update:** brief 0035 done and accepted (his words: "read it and i accept it, let's push and release"): the operations pack (`formwork/operations/`: ladder, capped iteration loop, staged spending, per route ship rule, frozen contracts, decision log, sourced release checklist, running parallel sessions safely, pitfalls ops-1 to ops-14), four templates, and `formwork/capabilities.md` as the one map every generated role and project instruction file points to; the setup bug writing AGENTS.md for gemini-cli is fixed. Brief 0034 (the research pack) is built, report written, waiting for his read back. Brief 0033 dropped (his words: "Close 0033"). `open_briefs = 5` under `[strength]` (his decision). Not yet released: version bump and PyPI publish are his steps (RELEASING.md).
 

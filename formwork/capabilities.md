@@ -14,6 +14,7 @@ row says NOT ESTABLISHED, say that too.
 
 | You want to | Use | Example |
 |---|---|---|
+| **learn to work with formwork** | the `formwork-onboarding` skill; [`onboarding.md`](onboarding.md) | "I just installed formwork. How do I use it?" walks you through the first run on your project, then how to fit it to your own setup |
 | **start from one sentence** | routing, [`route.md`](route.md) | "add dark mode" is said back as kind, size, team and first brief before anything happens |
 | **plan** | the `director` role; the brief and spec templates; the standing brief | "use the director to write me a brief for a photo renaming tool; do not build" |
 | **argue a costly choice** | a round, [`round.md`](round.md), run by the `lead`, with the `challenger` writing predictions first | "run a round on whether we move to Postgres" |
@@ -80,6 +81,7 @@ never pasted as a persona.
 |---|---|---|
 | `humanizer` | rewrites text the agent sends as you, so it reads like you | [`skills/humanizer/`](skills/humanizer/) |
 | `research-question` | writes a research question card with you and checks it against the pitfalls | [`skills/research-question/`](skills/research-question/) |
+| `formwork-onboarding` | walks a new user through formwork one step at a time, on their own project, then through fitting it to their setup | [`skills/formwork-onboarding/`](skills/formwork-onboarding/) |
 
 `formwork roles` places them in `.claude/skills/` for Claude Code. On the other
 runtimes the agent reads the skill file directly. Bringing in somebody else's

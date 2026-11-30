@@ -292,6 +292,10 @@ rule.
 
 ## Your first turn
 
+**New to formwork?** Ask your agent "how do I use formwork?" and it walks you
+through it on your own project, one step at a time:
+[`formwork/onboarding.md`](formwork/onboarding.md).
+
 The kit is files, and your agent reads files. So the first turn is you telling
 it to. Four that cover most of it:
 
@@ -387,9 +391,9 @@ in your own words, which beats it. Every role points at both.
 | **19 checks** | small programs that read your project and say green or red | `ls formwork/check/checks \| wc -l` |
 | **28 roles** | one file each, saying what that job does and where it stops | `ls formwork/roles/*/*.md \| wc -l` |
 | **48 rules** | 14 you meet daily, 34 for when you need them | `grep -c '^### ' formwork/rules/*.md` |
-| **2 skills** | `humanizer`, pinned at one upstream commit, for text the agent writes as you; `research-question`, written here | `ls formwork/skills` |
+| **3 skills** | `humanizer`, pinned at one upstream commit, for text the agent writes as you; `research-question` and `formwork-onboarding`, written here | `ls formwork/skills` |
 | **3 packs** | taste, research and operations: guidance with pitfalls, never a check | `ls -d formwork/taste formwork/research formwork/operations` |
-| **571 tests** | every guard and check, proved able to fail | `formwork test` |
+| **578 tests** | every guard and check, proved able to fail | `formwork test` |
 
 It is all text files and small programs. You can read every line. Nothing is
 hidden. Nothing is sent anywhere.
@@ -434,7 +438,7 @@ today:
 
 | | |
 |---|---|
-| **More skills** | two so far, `humanizer` and `research-question`, in `formwork/skills/`, placed into `.claude/skills/` by `formwork roles`. Claude Code only. Where the other three read skills from is NOT ESTABLISHED, so there `style.md` tells the agent to read the file directly |
+| **More skills** | three so far, `humanizer`, `research-question` and `formwork-onboarding`, in `formwork/skills/`, placed into `.claude/skills/` by `formwork roles`. Claude Code only. Where the other three read skills from is NOT ESTABLISHED, so there `style.md` tells the agent to read the file directly |
 | **A model per role** | not a kit feature. What is built is narrower: a role may carry `model`, `skills` and `color`, and the generator passes them to Claude Code as written instead of dropping them. On the other three it writes a note, not a key. Effort level is not carried. Whether the other three have an equivalent is NOT ESTABLISHED |
 | **Teams** | more than one person on the same standing brief. Today the method says one director at a time, and nobody has tried two |
 | **Roles invented on the fly** | asked for by somebody who tried the kit. It cuts across the check that stops two roles owning one job, so it stays a question we have not settled |
@@ -474,7 +478,7 @@ better after you have run it once than before.
 | [`taste/`](formwork/taste/) | optional taste packs: three kit items for every product, and packs for screens, web, deck, iOS and motion, each item saying what it catches and how it is found. Never a check |
 | [`research/`](formwork/research/) | optional research pack: a method for learning by building, a question card written before any work, an evaluation plan, and 21 pitfalls, each with what it catches and its source. Never a check |
 | [`operations/`](formwork/operations/) | optional operations pack: the ladder, limits on fixing, spending in stages, the per route ship rule, frozen contracts, the decision log, the sourced release checklist, running many sessions safely, and 14 pitfalls. Never a check |
-| [`skills/`](formwork/skills/) | skills the kit ships: one pinned to an upstream commit, one written here |
+| [`skills/`](formwork/skills/) | skills the kit ships: one pinned to an upstream commit, two written here |
 | [`bring-a-skill.md`](formwork/bring-a-skill.md) | how a project brings in somebody else's skill: pinned commit, licence kept, sha256, nothing updates on its own |
 | [`roles/`](formwork/roles/) | the roles, and how to write your own |
 | [`rules/`](formwork/rules/) | the rules, each saying what it catches |

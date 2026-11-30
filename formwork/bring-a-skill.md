@@ -20,6 +20,18 @@ kit only says how to keep what you fetched.
 2. **Find the licence.** A file with no licence is not free to use, the rule
    in `formwork/roles/packs/legal.md`. No licence file in the source
    repository means you do not bring it in. Ask the author, or write your own.
+
+   **Read every licence and notice file in the source, not only the first.**
+   One source can carry a licence for its code, a separate licence for its
+   text, and a notice that adds terms or contradicts them. Write in
+   `UPSTREAM.md` which file covers the `SKILL.md` text, by its original file
+   name. Copy that file's text into `LICENSE` beside the skill, so
+   `skill-provenance` can hash it. If it is unclear which terms cover the
+   skill, `legal` or you decide, or the skill is not brought in. If the
+   licence asks for attribution (CC BY 4.0 does), write the attribution in
+   `UPSTREAM.md`. Example: the claude-bughunter repository
+   (elementalsouls/Claude-BugHunter, read 2026-11-30) ships an MIT `LICENSE`,
+   a CC BY 4.0 `LICENSE-CONTENT`, and a `NOTICE` that its README contradicts.
 3. **Read all of it.** It will run in every agent that loads it, with that
    agent's tools.
 

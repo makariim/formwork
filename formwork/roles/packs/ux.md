@@ -132,6 +132,13 @@ worse solution, because people generalise from what they have already learned.
 If you break a pattern, break it visibly and for a reason you can say out loud.
 An almost-the-same control is worse than an obviously different one.
 
+Moving, hiding or removing a control that people already use costs them
+something. Before you call the work done, put each changed screen beside the
+same screen in the last release. (Limit: the source, erkamyaman/unslop-anything,
+read 2026-11-30, MIT, found this theme in roughly 7 percent of App Store and
+5 percent of Google Play low rated reviews of top chart apps, in one sample
+that a model labelled once and no person checked.)
+
 ### 8. Design it for the phone, in bad light, with one thumb
 
 Not because everybody is on a phone. Because that constraint kills everything

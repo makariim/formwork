@@ -246,6 +246,9 @@ would establish the rest.
 [`formwork/first-run.md`](formwork/first-run.md). Fifteen minutes, on your own
 project.
 
+**For an agent asked "how do I use formwork?":** walk the person through
+[`formwork/onboarding.md`](formwork/onboarding.md), even before install.
+
 For what is available at each step (plan, research, build, measure, review,
 report, release), [`formwork/capabilities.md`](formwork/capabilities.md).
 

@@ -6,6 +6,33 @@ version commit's message in git: `git show 02bd5f0` for 0.2.0 and
 
 ---
 
+## 1.2.0 (2026-12-01)
+
+- Bringing in a skill: read every licence and notice file in the source, not
+  only the first. `UPSTREAM.md` names the file that covers `SKILL.md`, by its
+  original name, and that file's text is copied into `LICENSE`; unclear terms
+  go to `legal` or the person, or the skill stays out; attribution licences
+  get the attribution in `UPSTREAM.md`. Source: the
+  claude-bughunter repository (elementalsouls/Claude-BugHunter), read
+  2026-11-30.
+- The `ux` role, consistency: taking away or relocating a control that
+  people rely on costs them, so put each changed screen beside the last
+  release before calling the work done. Source:
+  erkamyaman/unslop-anything (MIT), read 2026-11-30, with its limit
+  stated in the role (a small share of one sample of low rated reviews,
+  labelled once by a model, unchecked by a person).
+- Self onboarding. A new skill, `formwork-onboarding`, walks the person who
+  just installed formwork through it one short step at a time on their own
+  project: what it is and is not, the first run's refusal and demo, a first
+  brief, report and check, then how their own instruction files, skills and
+  agents fit beside the kit. A new page, `formwork/onboarding.md`, holds who
+  says what, what to change to make the kit yours, and what `formwork sync`
+  keeps. Reached from the README's first turn section and the capability map;
+  on Claude Code the skill is placed by `formwork install` and
+  `formwork roles`.
+
+---
+
 ## 1.1.0 (2026-11-22)
 
 - The operations pack. `formwork/operations/`: the ladder (each part alone,
