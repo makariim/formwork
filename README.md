@@ -28,9 +28,9 @@ own. Projects never had that. Now they do.*
 
 ```console
 $ pipx install formwork-kit
-$ formwork init && formwork install
+$ formwork init && formwork install --runtime claude-code
 $ formwork setup && formwork check
-GATE: green. 14 check(s), each shown to reject the wrong and accept the right.
+GATE: green. 19 check(s), each shown to reject the wrong and accept the right.
 ```
 
 <div align="center">

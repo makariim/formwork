@@ -209,7 +209,10 @@ faults. This extends `res-14` (the instrument is never tested).
 
 **An independent re-check.** A fresh session that built nothing re-runs every
 gate from its commands, never from the lane reports, and lists contradictions
-first. Before any spend, and before any release.
+first. Before any spend, and before any release. Its verdict holds for the
+work as it stood when it ran; edit anything afterwards, however small, and run
+it again before you release. Learned from diagram-design's ADR 0016, read
+2026-12-01.
 
 **An artifact audit.** Before believing a comparison, read a sample of failures
 and ask: real, or the harness? A check that fails on every item of one kind is

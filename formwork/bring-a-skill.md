@@ -123,3 +123,7 @@ A new upstream version takes effect only when somebody chooses it. To update:
   folder with no record, no licence, no full commit, or a file whose sha256 no
   longer matches. It fetches nothing, so it cannot tell whether the commit is
   real.
+- **It does not watch the whole folder.** Only `SKILL.md` and the first
+  licence file are hashed. A skill that ships references, scripts or assets
+  beside them can have those edited, and `formwork check` stays green. Seen
+  in cathrynlavery/diagram-design, read 2026-12-01.

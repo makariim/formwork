@@ -6,6 +6,19 @@ version commit's message in git: `git show 02bd5f0` for 0.2.0 and
 
 ---
 
+## 1.2.1 (2026-12-01)
+
+- README quick start: `formwork install` now shows `--runtime claude-code`;
+  without it, install fails in a fresh folder. The sample gate line shows 19
+  checks.
+- `bring-a-skill.md`, "What this does not do": the check hashes only
+  `SKILL.md` and the first licence, so other files a skill ships can change
+  while the gate stays green. Seen in cathrynlavery/diagram-design, read
+  2026-12-01.
+- Operations pack: an independent re-check speaks for the work as it stood
+  when it ran; any later edit means running it again before release. From
+  diagram-design's ADR 0016, read 2026-12-01.
+
 ## 1.2.0 (2026-12-01)
 
 - Bringing in a skill: read every licence and notice file in the source, not
