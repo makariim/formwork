@@ -56,7 +56,7 @@ Commands:
 
 ```
 rg '^status:' <health-app>/docs/briefs
-ls ~/Personal/Repos/{health-app,ship-ai,studio,desktop-app}/formwork/roles/project/
+ls ~/Projects/{health-app,ship-ai,studio,desktop-app}/formwork/roles/project/
 ```
 
 The desktop app's brief total: I listed the folder and the listing stopped at 100
@@ -78,7 +78,7 @@ need a project layer most. It ran without one.
 | research round shape ("six parts", "state of the art") | 9 | 5 briefs | health-app 0001; desktop-app 0004, 0503, 0505, 0603 |
 | "one story" or "user zero" | 6 | 5 briefs | 4 health-app, 1 desktop-app |
 
-Commands, each run over `~/Personal/Repos/{health-app,ship-ai,studio,desktop-app}/docs/briefs/*.md`
+Commands, each run over `~/Projects/{health-app,ship-ai,studio,desktop-app}/docs/briefs/*.md`
 (the usage row also over each `docs/standing.md`):
 
 ```
@@ -106,7 +106,7 @@ order of size, not as a census.
    direction, for his approval" (0505, 0603). One user, one instance.
 3. **The phase cycle cost one sentence.** Studio's standing brief records it
    from his words: "for each studio idea we get the research and and design and
-   implementation brief" (`~/Personal/Repos/studio/docs/standing.md`, line 19).
+   implementation brief" (`~/Projects/teaching/studio/docs/standing.md`, line 19).
    That is the "by hand" cost: one sentence, once per project.
 4. **Usage awareness is one project's problem.** All 26 hits are in desktop-app.
 5. **The director, not he, wrote the method.** In every the health app brief the "His

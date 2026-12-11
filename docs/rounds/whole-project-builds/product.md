@@ -7,7 +7,7 @@ date: 2026-11-15
 Brief 0022, the `product` role. Evidence is the four projects named in the round
 brief, read only. Method is quoted. Product content is not.
 
-Paths to other projects are written in full, starting `~/Personal/Repos/`.
+Paths to other projects are written in full, starting `~/Projects/`.
 Counts come with the search that produced them. "Grep" below means the
 ripgrep search tool, run with the pattern, the folder and the file glob shown.
 
@@ -68,11 +68,11 @@ recurred, and whether it belongs in a kit (general) or stays in the project
   no product code" (0041). Then 36 build briefs labelled
   "design A build, step N, part BN" (0440 to 0475), then "release 0.1.N", then
   "launch (wave 1)".
-- `~/Personal/Repos/studio/docs/briefs/0001-the-studio-designed.md`: "for each
+- `~/Projects/teaching/studio/docs/briefs/0001-the-studio-designed.md`: "for each
   studio idea we get the research and and design and implementation brief"
   (his words), and "the three briefs per idea (research, design,
   implementation), what each must answer, and what 'done' means".
-- `~/Personal/Repos/ship-ai/docs/briefs/0002-the-staff-deck.md`: the deck runs
+- `~/Projects/teaching/ship-ai/docs/briefs/0002-the-staff-deck.md`: the deck runs
   "in three phases (words, design, build) and stops for [the person's] yes
   after each". Then "his change": "i dont want to be stopped in the middle".
 
@@ -98,7 +98,7 @@ order.
   the art; meaning for the product; ranked proposals with evidence, cost and
   what each replaces; risks and unknowns). Then a cross reading round, "Round 3, the story" (one integrator joins everything), "Round 4,
   challenge", "Spec update".
-- `~/Personal/Repos/ship-ai/docs/briefs/0001-the-roadmap.md`: two researchers,
+- `~/Projects/teaching/ship-ai/docs/briefs/0001-the-roadmap.md`: two researchers,
   a planner, "Content writer (integrator)", then "Challenger: reads the roadmap
   cold".
 - `<desktop-app>/docs/briefs/0034-requirements-first.md` and
@@ -136,7 +136,7 @@ the integrator step, and the spec update at the end.
   unnecessary statements or wordings", "no pills anywhere".
 - `<desktop-app>/docs/standing.md`, 2026-11-08: "his taste changed".
   Glow went from banned to welcome.
-- `~/Personal/Repos/ship-ai/docs/standing.md`: a deck font "so dead ... so
+- `~/Projects/teaching/ship-ai/docs/standing.md`: a deck font "so dead ... so
   generic".
 
 **Recurred.** "dead": 31 times in 15 files (Grep `\bdead\b`, case insensitive,
@@ -211,7 +211,7 @@ files (Grep `staff (senior )?review|fine to proceed`, case insensitive, in
 `<desktop-app>/docs/briefs`). Experience review on the running
 product: health-app 0004, desktop-app 0475 and 0485 (by reading). The ship-ai director
 "rendered every PDF page" before the person saw the deck
-(`~/Personal/Repos/ship-ai/docs/standing.md`).
+(`~/Projects/teaching/ship-ai/docs/standing.md`).
 
 **General or personal.** General. After launch, desktop-app added a feedback ledger
 (`<desktop-app>/docs/feedback.md`: each item gets the next F number,
@@ -688,10 +688,10 @@ Headings as the projects actually used them. Each one fits on a page.
   briefs 0034, 0039, 0441, 0445, 0449, 0457, 0463, 0466, 0470, 0475, 0478,
   0485, 0490, 0492 (14 briefs), the stream line of every brief, and reports
   0457 and 0475 plus the headings of 12 reports from 0441 to 0492.
-- Ship-ai (`~/Personal/Repos/ship-ai/`): briefs 0001 and 0002, report 0002
+- Ship-ai (`~/Projects/teaching/ship-ai/`): briefs 0001 and 0002, report 0002
   (first 50 lines), standing, the project-manager role, the other three role
   names.
-- Studio (`~/Personal/Repos/studio/`): brief 0001, report 0001 (first 40
+- Studio (`~/Projects/teaching/studio/`): brief 0001, report 0001 (first 40
   lines), the AGENTS.md match lines.
 
 ## What I could not establish
@@ -717,7 +717,7 @@ Headings as the projects actually used them. Each one fits on a page.
 
 **I yield on the cycle as a list of phases, and adjust it to two gates.** For
 the order alone, the honest answer is "nothing, it saves typing". Studio's whole
-cycle was one sentence (`~/Personal/Repos/studio/docs/standing.md` line 19), and
+cycle was one sentence (`~/Projects/teaching/studio/docs/standing.md` line 19), and
 the director expanded it correctly. A fixed list is overhead for decks and notes.
 
 Two failures a director expanding one sentence did not catch:

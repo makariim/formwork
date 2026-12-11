@@ -19,7 +19,7 @@ Runs alone, start to finish. Never stop to ask him. **Research and a proposal on
 - Three projects that used formwork for whole products (read only; private data stays private, quote only method, never personal or health content):
   - `<health-app>`: `docs/product-spec.md`, `docs/briefs/` 0001 to 0005, `docs/reports/`, `docs/research/the-story.md`, `docs/design/round-2/director-ai-check.md`, `docs/review/round-1/findings.md`, `<health-app>/formwork/roles/project/`. Never open `docs/profile/`.
   - `<desktop-app>`: `docs/standing.md` (the last 60 entries), `docs/feedback.md`, a sample of briefs and reports from 0440 onward.
-  - `~/Personal/Repos/ship-ai` and `~/Personal/Repos/studio`: their briefs and reports.
+  - `~/Projects/teaching/ship-ai` and `~/Projects/teaching/studio`: their briefs and reports.
 
 ## The team (run as the `lead` role)
 

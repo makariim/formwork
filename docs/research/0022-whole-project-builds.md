@@ -390,8 +390,8 @@ BMAD-METHOD, superpowers, anthropics/skills, agent-os, claude-task-master,
 MetaGPT, ChatDev, autogen, gstack.
 
 The four projects, read only, method quoted, no personal or health content:
-`<health-app>`, `<desktop-app>`, `~/Personal/Repos/ship-ai`,
-`~/Personal/Repos/studio`. The health app's profile folder was never opened.
+`<health-app>`, `<desktop-app>`, `~/Projects/teaching/ship-ai`,
+`~/Projects/teaching/studio`. The health app's profile folder was never opened.
 
 NOT ESTABLISHED: routing accuracy at formwork's size; whether a role made mid
 session can be spawned in it; Apple's guidelines; plan limits; what a round

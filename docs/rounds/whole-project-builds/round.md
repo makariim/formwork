@@ -32,7 +32,7 @@ Four disputes were settled by opening a file, so nobody spent a turn on them.
 1. **How often "run alone" was typed by hand.** Challenger counted 38 briefs,
    product 57. Both used narrow patterns. The union, plus "never wait for
    him", is **155 of 218 briefs, in all four projects** (health-app 5, ship-ai 1,
-   studio 1, desktop-app 147). Command, from `~/Personal/Repos`:
+   studio 1, desktop-app 147). Command, from `~/Projects`:
    `rg -l -i "(never|do not|don't) stop to ask|runs alone|dont want to be stopped|i dont want to get interrupted|never wait for him" health-app/docs/briefs ship-ai/docs/briefs studio/docs/briefs desktop-app/docs/briefs | wc -l`.
 2. **Whether the phase cycle appears outside the health app.** Phase cycle wording
    appears in all four projects' docs (health-app 4 files, ship-ai 2, studio 2,

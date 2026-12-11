@@ -98,8 +98,8 @@ building a small ask (a task keeps a one line brief).
 - `<desktop-app>`: `docs/standing.md` (the last 60 entries),
   `docs/feedback.md`, a sample of briefs and reports from 0440 onward. 204 briefs,
   310 reports.
-- `~/Personal/Repos/ship-ai` (2 briefs, project roles: academic-researcher,
-  content-writer, field-researcher, project-manager) and `~/Personal/Repos/studio`
+- `~/Projects/teaching/ship-ai` (2 briefs, project roles: academic-researcher,
+  content-writer, field-researcher, project-manager) and `~/Projects/teaching/studio`
   (1 brief): their briefs and reports.
 
 ## Output

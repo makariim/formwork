@@ -14,7 +14,7 @@ built differently each time, and the kit's checks cannot see any of it.
 
 - The health app, ship-ai and this kit's own brief 0022 all carry a `stream:` line in
   brief frontmatter (`<health-app>/docs/briefs/0003-build.md` says
-  `stream: build`; `~/Personal/Repos/ship-ai/docs/briefs/0001-the-roadmap.md`
+  `stream: build`; `~/Projects/teaching/ship-ai/docs/briefs/0001-the-roadmap.md`
   says `stream: course`; `docs/briefs/0022-whole-project-builds.md` says
   `stream: method`). No check reads it. No file declares which streams exist.
 - The desktop app declares streams in a table in `<desktop-app>/docs/standing.md`
@@ -48,7 +48,7 @@ Rejected. The director already owns "what happens next"
 fact away from the director, or holds a second copy of it. Both are the
 authority failure this role exists to catch. It already happened once in
 miniature: ship-ai's project-manager role owns "the plan: phases, milestones,
-the session calendar" (`~/Personal/Repos/ship-ai/formwork/roles/project/project-manager.md`)
+the session calendar" (`~/Projects/teaching/ship-ai/formwork/roles/project/project-manager.md`)
 while the director owns what happens next. `role-shape` passed it, because the
 slugs differ (`course-plan` against `what-happens-next`). The check compares
 slugs, not meaning. A whole layer built that way would be the same overlap at
@@ -699,7 +699,7 @@ In other projects, method only: `<health-app>/formwork/roles/project/ux-principa
 the file lists of the health app's `docs/briefs/`, `docs/design/`, `docs/review/`,
 `docs/research/`, and the first 40 lines of
 `<health-app>/docs/briefs/0003-build.md`;
-`~/Personal/Repos/ship-ai/formwork/roles/project/project-manager.md` and the
+`~/Projects/teaching/ship-ai/formwork/roles/project/project-manager.md` and the
 `stream:` lines of its two briefs; the head of
 `<desktop-app>/docs/standing.md`, the file list of its `docs/` and
 `docs/streams/`, and the first 50 lines of
